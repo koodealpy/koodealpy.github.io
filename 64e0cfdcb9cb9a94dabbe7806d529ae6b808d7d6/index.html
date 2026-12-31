@@ -18,6 +18,7 @@
 
 
 <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#eef3f1;--sheet:#fff;--ink:#10231f;--teal:#0b5d54;--line:#cbd9d5;--mark:#f2b705}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'Anek Latin',system-ui,sans-serif}
@@ -42,6 +43,12 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Anek Latin',
 .dl[hidden],.card[hidden]{display:none}
 .card-img-top{background:#051367;padding:1rem;height:6rem;object-fit:contain}
 #none{text-align:center;grid-column:1/-1}
+.card,.card .card-title{font-family:'Poppins',system-ui,sans-serif}
+.card .dl{font-size:.92rem;font-weight:500}
+.card .card-title{font-weight:700}
+.top{width:fit-content;max-width:calc(100% - 2rem);margin:1rem auto 0;padding:.5rem 1.5rem;border-bottom-width:3px;border-radius:8px;text-align:center}
+.top h2{font-size:clamp(1.2rem,4vw,1.6rem)}
+footer{grid-column:1/-1;text-align:center;padding:1rem;font-size:.9rem}
 </style>
 <title>eOffice Repository|IT MISSION ALAPPUZHA</title>
 
@@ -49,7 +56,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Anek Latin',
 
 <body oncontextmenu="return false; ">
 
-<header class="top"><div class="wrap"><h2>IT MISSION ALAPPUZHA</h2><p>eOffice downloads: signers, certificates, Java and VPN</p><input id="q" type="search" placeholder="Search downloads, e.g. Ubuntu" aria-label="Search downloads"></div></header>
+<header class="top"><div class="wrap"><h2>IT MISSION ALAPPUZHA</h2></div></header>
 
 <!-- <div class="container-fluid"><div class="row"><div class="col-md-12" style="background: #0E185F; text-align: center; padding: 4px;"><marquee class="container"><a href="https://ksitmalappuzha.in/timeline/" title="ഇനി ഫയൽ എല്ലാം ഇ ഓഫീസ് വഴി ആണേ ....." target="_blank" style="color:#FFF8F3;"><b>The New Version of eOffice(eFile 7.2.0) Has Been Launched.</b></a></marquee></div></div></div> -->
 
@@ -247,22 +254,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Anek Latin',
 
 
 
-<p id="none" hidden>No downloads match. Try a shorter word.</p>
-<script>
-document.getElementById('q').addEventListener('input',function(){
-  var q=this.value.trim().toLowerCase(),any=false;
-  document.querySelectorAll('.card').forEach(function(c){
-    var n=0;
-    c.querySelectorAll('.dl').forEach(function(a){
-      a.hidden=!a.textContent.toLowerCase().includes(q);
-      if(!a.hidden)n++;
-    });
-    c.hidden=!n; any=any||n>0;
-    c.querySelectorAll('.card-title').forEach(function(h){h.style.display=q?'none':''});
-  });
-  document.getElementById('none').hidden=any;
-});
-</script>
+<footer>Designed and developed by IT Mission Alappuzha</footer>
 </body>
 
 </html>
