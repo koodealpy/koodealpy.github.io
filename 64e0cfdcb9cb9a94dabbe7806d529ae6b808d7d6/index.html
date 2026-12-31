@@ -17,13 +17,39 @@
 
 
 
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef3f1;--sheet:#fff;--ink:#10231f;--teal:#0b5d54;--line:#cbd9d5;--mark:#f2b705}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Anek Latin',system-ui,sans-serif}
+.top{background:var(--teal);color:#fff;padding:2rem 1rem;border-bottom:6px solid var(--mark)}
+.wrap{max-width:1140px;margin:auto}
+.top h2{margin:0;font-weight:800;font-size:clamp(1.7rem,5vw,2.8rem)}
+.top p{margin:.25rem 0 1rem}
+#q{width:100%;max-width:28rem;padding:.7rem 1rem;border:0;border-radius:6px;font:inherit}
+.row{max-width:1140px;margin:2rem auto;padding:0 1rem;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));align-items:start}
+.row>br{display:none}
+.row>*{width:auto;margin:0;padding:0}
+.card{background:var(--sheet);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:8px}
+.card-body{padding:1rem}
+.card-title{font-weight:800;font-size:1.15rem;margin:1rem 0 .25rem}
+.card-title:first-of-type{margin-top:0}
+.card-title u{text-decoration:none}
+.dl{display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:.7rem .25rem;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+.dl::after{content:"Download";flex:none;font-size:.85rem;padding:.15rem .7rem;border:1px solid var(--teal);border-radius:99px;color:var(--teal)}
+.dl:hover{color:var(--teal);background:#f3f8f7}
+.dl:hover::after{background:var(--teal);color:#fff}
+.dl:focus-visible,#q:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.dl[hidden],.card[hidden]{display:none}
+.card-img-top{background:#051367;padding:1rem;height:6rem;object-fit:contain}
+#none{text-align:center;grid-column:1/-1}
+</style>
 <title>eOffice Repository|IT MISSION ALAPPUZHA</title>
 
 </head>
 
-<body oncontextmenu="return false; "style="background-color: #0A1931;">
+<body oncontextmenu="return false; ">
 
-<h2 style="text-align: center;color:#F7F6F2;"><u>IT MISSION ALAPPUZHA</u></h2>
+<header class="top"><div class="wrap"><h2>IT MISSION ALAPPUZHA</h2><p>eOffice downloads: signers, certificates, Java and VPN</p><input id="q" type="search" placeholder="Search downloads, e.g. Ubuntu" aria-label="Search downloads"></div></header>
 
 <!-- <div class="container-fluid"><div class="row"><div class="col-md-12" style="background: #0E185F; text-align: center; padding: 4px;"><marquee class="container"><a href="https://ksitmalappuzha.in/timeline/" title="ഇനി ഫയൽ എല്ലാം ഇ ഓഫീസ് വഴി ആണേ ....." target="_blank" style="color:#FFF8F3;"><b>The New Version of eOffice(eFile 7.2.0) Has Been Launched.</b></a></marquee></div></div></div> -->
 
@@ -35,17 +61,17 @@
 
 <img src="/doodles/mom.png" alt="Happy Mother's Day" class="img-responsive center-block" title="Maa... Tujhe Shukriya. KSITM Alappuzha salutes all moms on this Mother's Day." style="position: absolute;" /> -->
 
-</marquee>
+
 
 <div class="row">
 
-<div class="card" style="width: 18rem;top:3rem ;left: 3rem;background-color: #051367;">
+<div class="card">
 
 <img src="http://web.archive.org/web/20220723143721im_/https://eoffice.gov.in/images/logo.png" class="card-img-top" alt=""> 
 
 <div class="card-body">
 
-<h5 class="card-title" style="text-align: center;color:#FFF8F3;"><b><u>Digital Signer Service Installer</u></b></h5>
+<h5 class="card-title"><b><u>Digital Signer Service Installer</u></b></h5>
 
 <!-- <a href="javascript:void(0)" onclick="location.href='http://www.google.com'"> -->
 
@@ -54,25 +80,25 @@
 <br> -->
 <!--     link accessibile -->
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1mlnzT2Akh_gr9WtaYC9hPrQLWmGCbhwm/view?usp=drivesdk'" class="btn btn-primary"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2Ubuntu Installer</a> &nbsp; <br> -->
- <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1AAKvc_daHC8Sc2qL2M8Q0O-xbJOzQC0Z/view?usp=sharing'" class="btn btn-primary"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2Ubuntu Installer</a> &nbsp; <br>  
+ <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1AAKvc_daHC8Sc2qL2M8Q0O-xbJOzQC0Z/view?usp=sharing'" class="dl"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2Ubuntu Installer</a>    
 
-<br>  
+  
     <!--     link accessibile -->
 <!--     <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/144ufAg4EjSGsiHdRPsz0o8GaJ8Ijr0-d/view?usp=drivesdk'" class="btn btn-primary"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2 Windows Installer x64</a> &nbsp; <br> -->
-  <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1h8Rjrtgj1kNaVHleYboC9Rc1SH1LwCvI/view?usp=sharing'" class="btn btn-primary"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2 Windows Installer x64</a> &nbsp;
+  <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1h8Rjrtgj1kNaVHleYboC9Rc1SH1LwCvI/view?usp=sharing'" class="dl"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2 Windows Installer x64</a> 
 
-<br>   
-    <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1sAks7WXzbgSRHVOXBIm_ZES-Z5Du-4L5/view?usp=sharing'" class="btn btn-primary"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2 MAC OS Installer x64</a> &nbsp;
+   
+    <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1sAks7WXzbgSRHVOXBIm_ZES-Z5Du-4L5/view?usp=sharing'" class="dl"title="sudo bash Digital_Signer_Service-7.0.2.sh">DSC v7.0.2 MAC OS Installer x64</a> 
 
-<br>   
+   
 
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/DigitalSignerServicev7.0.1WindowsInstallerx64.zip'" class="btn btn-primary">Windows DSCSigner 64Bit (7.0.1)</a> &nbsp; <br><br>  -->
 
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/DigitalSignerService7.0.1WindowsInstallerx86.zip'" class="btn btn-primary">Windows DSCSigner 32Bit (7.0.1)</a>&nbsp; <br> -->
-<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/NICDSign1.9.9.zip'" class="btn btn-primary">NICDSign 1.9.9(Windows)</a><br><br>
- <a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/NICDSign2_0_1_Ubuntu.zip'" class="btn btn-primary">NICDSign 2.0.1(Ubuntu)</a><br><br>
-<a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/NICDSign_3.0.46_x64.zip'" class="btn btn-primary">NICDSign 3.0(Windows)</a><br><br>
-<br> 
+<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/NICDSign1.9.9.zip'" class="dl">NICDSign 1.9.9(Windows)</a>
+ <a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/NICDSign2_0_1_Ubuntu.zip'" class="dl">NICDSign 2.0.1(Ubuntu)</a>
+<a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/NICDSign_3.0.46_x64.zip'" class="dl">NICDSign 3.0(Windows)</a>
+ 
 
 
 
@@ -98,56 +124,56 @@
 
 </div>
 
-</div><br>
-
-<br><br>
+</div>
 
 
 
-<div class="card" style="width: 18rem;top:3rem ;left: 4rem;right: 2rem;background-color: #051367;">
+
+
+<div class="card">
 
 <img src="http://web.archive.org/web/20220723143721im_/https://eoffice.gov.in/images/logo.png" class="card-img-top" alt=""> 
 
 <div class="card-body">
 
-<h5 class="card-title" style="text-align: center;color:#FFF8F3;"><b><u>Digital Signature & Java</u></b></h5>
+<h5 class="card-title"><b><u>Digital Signature & Java</u></b></h5>
 
 <!-- <a href="javascript:void(0)" onclick="location.href='http://www.google.com'"> -->
 
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://bit.ly/45vZMWL'" class="btn btn-primary" title="Latest Firefox-112">Ubuntu 64Bit [Version:115]</a> &nbsp; <br> <br>
 
 <a href= "javascript:void(0)" onclick="location.href='https://bit.ly/3YmNltC'" class="btn btn-primary" title="Latest Firefox-112">Ubuntu 32Bit [Version:115]</a> &nbsp; <br> -->
-<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/proxkeycrypto.deb'" class="btn btn-primary">Proxkey V3 Ubuntu</a><br><br>
-<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/portsolution.zip'" class="btn btn-primary">Port Solution <title>sudo bash install.sh </title> </a><br>
-<br> 
-<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/file/releases/download/vpn/jre-8u321-windows-x64.exe'" class="btn btn-primary">Java Windows</a> &nbsp; <br><br>
-<a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/java8u221_64bit.tar'" class="btn btn-primary">Java Ubuntu 64 Bit</a><br> 
+<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/proxkeycrypto.deb'" class="dl">Proxkey V3 Ubuntu</a>
+<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/portsolution.zip'" class="dl" title="sudo bash install.sh ">Port Solution</a>
+ 
+<a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/file/releases/download/vpn/jre-8u321-windows-x64.exe'" class="dl">Java Windows</a>  
+<a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/java8u221_64bit.tar'" class="dl">Java Ubuntu 64 Bit</a> 
 
- <br>
-<br>
-
+ 
 
 
-<h5 class="card-title" style="text-align: center;color:#FFF8F3;"><b><u>Certificates</u></b> </h5>
+
+
+<h5 class="card-title"><b><u>Certificates</u></b> </h5>
 
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/Certificate.updated_2022.zip'" class="btn btn-primary" title="Import Certificate into DSC Token(Token issued by Capricorn)"> Capricorn Certificates</a>&nbsp; <br><br> -->
-<a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/drive/folders/1l8gVNCRaD4yJP-ZMM3xPx0GqxC3PqJXn?usp=sharing'" class="btn btn-primary" title="Import Certificate into DSC Token(latest token serial number start with WD)">Cerificates V3</a>&nbsp; <br><br>
-<a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1QeE5uHfJXh2yKMeAd3wEMtfGEcri1eI2/view?usp=share_link'" class="btn btn-primary" title="Import Certificate into DSC Token(Token issued by eMudra)">eMudra Certificates</a>&nbsp; <br><br>
+<a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/drive/folders/1l8gVNCRaD4yJP-ZMM3xPx0GqxC3PqJXn?usp=sharing'" class="dl" title="Import Certificate into DSC Token(latest token serial number start with WD)">Certificates V3</a> 
+<a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1QeE5uHfJXh2yKMeAd3wEMtfGEcri1eI2/view?usp=share_link'" class="dl" title="Import Certificate into DSC Token(Token issued by eMudra)">eMudra Certificates</a> 
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1gkrq-W2FRSN-l4Z4G1gsFWQf2pSU6WNy/view?usp=share_link'" class="btn btn-primary" title="Import Certificate into DSC(old token)">Certificates old 2014</a>&nbsp; <br><br> -->
 
 <!-- <a href= "javascript:void(0)" onclick="location.href='https://bit.ly/3LVDncl'" class="btn btn-primary" title="Add RootCA Certificate in Browser">RootCA Certificate</a> -->
 
-<br>
+
 
 </div>
 
 
 
-</div><br>
+</div>
 
 <!-- ----------------- -->
 
-<div class="card" style="width: 18rem;top:3rem ;left: 5rem;right: 2rem;background-color: #051367;">
+<div class="card">
 
     <img src="http://web.archive.org/web/20220723143721im_/https://eoffice.gov.in/images/logo.png" class="card-img-top" alt=""> 
     
@@ -155,39 +181,39 @@
     
     
     
-    <h5 class="card-title" style="text-align: center;color:#FFF8F3;"><b><u>VPN</u></b></h5>
+    <h5 class="card-title"><b><u>VPN</u></b></h5>
     
-    <a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/HySecure_Client_5.1.4.16.deb'" class="btn btn-primary">Accops VPN Ubuntu</a> &nbsp; <br>
+    <a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/HySecure_Client_5.1.4.16.deb'" class="dl">Accops VPN Ubuntu</a>  
     
-    <br>
     
-    <a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/VPNClientSetup.exe'" class="btn btn-primary">Accops VPN Windows</a>&nbsp; <br>
     
-    <br>
+    <a href= "javascript:void(0)" onclick="location.href='https://github.com/ksitmalp/thee/releases/download/theee/VPNClientSetup.exe'" class="dl">Accops VPN Windows</a> 
+    
+    
 
-     <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1RDnik71Sj4YeaUsarjhxYiKla8K8CXz1/view'" class="btn btn-primary" title="sudo cp hysecure.desktop /usr/share/applications/hysecure.desktop">hysecure.desktop</a>&nbsp; <br><br>
+     <a href= "javascript:void(0)" onclick="location.href='https://drive.google.com/file/d/1RDnik71Sj4YeaUsarjhxYiKla8K8CXz1/view'" class="dl" title="sudo cp hysecure.desktop /usr/share/applications/hysecure.desktop">hysecure.desktop</a> 
    
-     <h5 class="card-title" style="text-align: center;color:#FFF8F3;"><b><u>KFON eOffice</u></b> </h5>
-       <a href= "javascript:void(0)" onclick="location.href='https://github.com/koodealpy/koodealpy.github.io/releases/download/kfon/ealp.sh'"class="btn btn-primary">KFON Alappuzha</a>&nbsp; <br><br>
+     <h5 class="card-title"><b><u>KFON eOffice</u></b> </h5>
+       <a href= "javascript:void(0)" onclick="location.href='https://github.com/koodealpy/koodealpy.github.io/releases/download/kfon/ealp.sh'"class="dl">KFON Alappuzha</a> 
     
    
-    <h5 class="card-title" style="text-align: center;color:#FFF8F3;"><b><u>macOS</u></b></h5>
-    <a href= "javascript:void(0)" onclick="location.href='https://www.support.cryptoplanet.in/DownloadFiles/proxkey_mac.pkg'" class="btn btn-primary" title="sudo installer -pkg /package_name.pkg -target /">ProxKey Token macOS</a> &nbsp; <br>
+    <h5 class="card-title"><b><u>macOS</u></b></h5>
+    <a href= "javascript:void(0)" onclick="location.href='https://www.support.cryptoplanet.in/DownloadFiles/proxkey_mac.pkg'" class="dl" title="sudo installer -pkg /package_name.pkg -target /">ProxKey Token macOS</a>  
     
-    <br>
+    
     
     <!-- <a href= "javascript:void(0)" onclick="location.href='https://github.com/hasthamalp/pie/releases/download/dscsigner/DigitalSignerServicev7.0.1MACInstaller.zip'" class="btn btn-primary">macOS DSCSigner (7.0.1)</a><br>
     
     <br> -->
-    <a href= "javascript:void(0)" onclick="location.href='https://propalmsnetwork-my.sharepoint.com/:u:/g/personal/support_accops_com/EUVtHTSc-QBKhpOxnIPtoR8BAaU4B03lB9dFWA5_V3n1CQ?e=QvtjUJ'" class="btn btn-primary" title="FILE RECEIVED FROM CERT-K (NOV 2025)">Accops VPN macOS</a>&nbsp; <br>
+    <a href= "javascript:void(0)" onclick="location.href='https://propalmsnetwork-my.sharepoint.com/:u:/g/personal/support_accops_com/EUVtHTSc-QBKhpOxnIPtoR8BAaU4B03lB9dFWA5_V3n1CQ?e=QvtjUJ'" class="dl" title="FILE RECEIVED FROM CERT-K (NOV 2025)">Accops VPN macOS</a> 
     
-    <br>
+    
     
     </div>
     
     
     
-    </div><br>
+    </div>
     
     <script>
         document.onkeydown = function(e) {
@@ -221,6 +247,22 @@
 
 
 
+<p id="none" hidden>No downloads match. Try a shorter word.</p>
+<script>
+document.getElementById('q').addEventListener('input',function(){
+  var q=this.value.trim().toLowerCase(),any=false;
+  document.querySelectorAll('.card').forEach(function(c){
+    var n=0;
+    c.querySelectorAll('.dl').forEach(function(a){
+      a.hidden=!a.textContent.toLowerCase().includes(q);
+      if(!a.hidden)n++;
+    });
+    c.hidden=!n; any=any||n>0;
+    c.querySelectorAll('.card-title').forEach(function(h){h.style.display=q?'none':''});
+  });
+  document.getElementById('none').hidden=any;
+});
+</script>
 </body>
 
 </html>
